@@ -1,0 +1,134 @@
+Было
+```
+import IconAction from 'arui-private/icon-action'
+<IconAction action="delete" />
+```
+Стало
+```
+import IconDelete from 'arui-feather/icon/action/delete'
+<IconDelete />
+```
+
+| Old | New | ComponentName | Category |
+|-------|--------|--------|--------|
+| action_arrow | - | - | - |
+| action_attachment | attachment | IconAttachment | action |
+| action_check | check | IconCheck | ui |
+| action_delete | delete | IconDelete | action |
+| action_down | down | IconDown | ui |
+| action_error | error | IconError | ui |
+| action_fail | fail | IconFail | ui |
+| action_left | left | IconLeft | ui |
+| action_ok | ok | IconOk | ui |
+| action_ok_filled | ok-filled | IconOkFilled | ui |
+| action_repeat | repeat | IconRepeat | action |
+| action_right | right | IconRight | ui |
+| action_submit | submit | IconSubmit | ui |
+| action_up | up | IconUp | ui |
+| bank_10223 | bank-10223 | IconBank10223 | brand |
+| bank_1309 | bank-1309 | IconBank1309 | brand |
+| bank_1415 | bank-1415 | IconBank1415 | brand |
+| bank_1490 | bank-1490 | IconBank1490 | brand |
+| bank_1516 | bank-1516 | IconBank1516 | brand |
+| bank_2377 | bank-2377 | IconBank2377 | brand |
+| bank_2449 | bank-2449 | IconBank2449 | brand |
+| bank_244 | bank-244 | IconBank244 | brand |
+| bank_256 | bank-256 | IconBank256 | brand |
+| bank_285 | bank-285 | IconBank285 | brand |
+| bank_3001 | bank-3001 | IconBank3001 | brand |
+| bank_3308 | bank-3308 | IconBank3308 | brand |
+| bank_351 | bank-351 | IconBank351 | brand |
+| bank_404 | bank-404 | IconBank404 | brand |
+| bank_4267 | bank-4267 | IconBank4267 | brand |
+| bank_439 | bank-439 | IconBank439 | brand |
+| bank_4924 | bank-4924 | IconBank4924 | brand |
+| bank_5030 | bank-5030 | IconBank5030 | brand |
+| bank_5475 | bank-5475 | IconBank5475 | brand |
+| bank_6415 | bank-6415 | IconBank6415 | brand |
+| bank_7311 | bank-7311 | IconBank7311 | brand |
+| bank_7686 | bank-7686 | IconBank7686 | brand |
+| bank_7687 | bank-7687 | IconBank7687 | brand |
+| bank_8967 | bank-8967 | IconBank8967 | brand |
+| bank_9908 | bank-9908 | IconBank9908 | brand |
+| card_belkart | card-belkart | IconCardBelkart | brand |
+| card_maestro | card-maestro | IconCardMaestro | brand |
+| card_mastercard | card-mastercard | IconCardMastercard | brand |
+| card_visa | card-visa | IconCardVisa | brand |
+| card_visaelectron | card-visaelectron | IconCardVisaelectron | brand |
+| category_appliances | category-appliances | IconCategoryAppliances | category |
+| category_auto | category-auto | IconCategoryAuto | category |
+| category_award | category-award | IconCategoryAward | category |
+| category_books_movies | category-books-movies | IconCategoryBooks-movies | category |
+| category_budget | category-budget | IconCategoryBudget | category |
+| category_business | category-business | IconCategoryBusiness | category |
+| category_business_activity | category-business-activity | IconCategoryBusinessActivity | category |
+| category_business_trip | category-business-trip | IconCategoryBusinessTrip | category |
+| category_cash | category-cash | IconCategoryCash | category |
+| category_cashback | category-cashback | IconCategoryCashback | category |
+| category_charity | category-charity | IconCategoryCharity | category |
+| category_dress | category-dress | IconCategoryDress | category |
+| category_education | category-education | IconCategoryEducation | category |
+| category_entertainment | category-entertainment | IconCategoryEntertainment | category |
+| category_family | category-family | IconCategoryFamily | category |
+| category_finance | category-finance | IconCategoryFinance | category |
+| category_forgot | category-forgot | IconCategoryForgot | category |
+| category_gasoline | category-gasoline | IconCategoryGasoline | category |
+| category_gibdd_fines | category-gibdd-fines | IconCategoryGibddFines | category |
+| category_health | category-health | IconCategoryHealth | category |
+| category_hobby | category-hobby | IconCategoryHobby | category |
+| category_housekeeping | category-housekeeping | IconCategoryHousekeeping | category |
+| category_investments | category-investments | IconCategoryInvestments | category |
+| category_loans | category-loans | IconCategoryLoans | category |
+| category_medicine | category-medicine | IconCategoryMedicine | category |
+| category_mobile_internet | category-mobile-internet | IconCategoryMobileInternet | category |
+| category_mortgage | category-mortgage | IconCategoryMortgage | category |
+| category_other | category-other | IconCategoryOther | category |
+| category_person | category-person | IconCategoryPerson | category |
+| category_pets | category-pets | IconCategoryPets | category |
+| category_rent | category-rent | IconCategoryRent | category |
+| category_repairs | category-repairs | IconCategoryRepairs | category |
+| category_restaurants | category-restaurants | IconCategoryRestaurants | category |
+| category_scholarship | category-scholarship | IconCategoryScholarship | category |
+| category_shopping | category-shopping | IconCategoryShopping | category |
+| category_tax_fines | category-tax-fines | IconCategoryTaxFines | category |
+| category_transport | category-transport | IconCategoryTransport | category |
+| category_travel | category-travel | IconCategoryTravel | category |
+| category_user | category-user | IconCategoryUser | category |
+| currency_chf | currency-chf | IconCurrencyChf | currency |
+| currency_eur | currency-eur | IconCurrencyEur | currency |
+| currency_gbp | currency-gbp | IconCurrencyGbp | currency |
+| currency_jpy | currency-jpy | IconCurrencyJpy | currency |
+| currency_rub | currency-rub | IconCurrencyRub | currency |
+| currency_usd | currency-usd | IconCurrencyUsd | currency |
+| format_1c | format-1c | IconFormat1c | file |
+| format_attach | format-attach | IconFormatAttach | file |
+| format_csv | format-csv | IconFormatCsv | file |
+| format_default | format-default | IconFormatDefault | file |
+| format_doc | format-doc | IconFormatDoc | file |
+| format_pdf | format-pdf | IconFormatPdf | file |
+| format_png | format-png | IconFormatPng | file |
+| format_ppt | format-ppt | IconFormatPpt | file |
+| format_sketch | format-sketch | IconFormatSketch | file |
+| format_svg | format-svg | IconFormatSvg | file |
+| format_txt | format-txt | IconFormatTxt | file |
+| format_xls | format-xls | IconFormatXls | file |
+| format_xml | format-xml | IconFormatXml | file |
+| network_facebook | network-facebook | IconNetworkFacebook | brand |
+| network_twitter | network-twitter | IconNetworkTwitter | brand |
+| network_vk | network-vk | IconNetworkVk | brand |
+| tool_calendar | calendar | IconCalendar | entity |
+| tool_close | close | IconClose | ui |
+| tool_draft | draft | IconDraft | entity |
+| tool_email | email | IconEmail | action |
+| tool_filter | filter | IconFilter | action |
+| tool_geolocation | geolocation | IconGeolocation | ui |
+| tool_help | help | IconHelp | ui |
+| tool_helpfilled | helpfilled | IconHelpfilled | ui |
+| tool_info | info | IconInfo | ui |
+| tool_lock | lock | IconLock | action |
+| tool_payment_plus | payment-plus | IconPaymentPlus | banking |
+| tool_payment_rounded_plus | payment-rounded-plus | IconPaymentRoundedPlus | banking |
+| tool_printer | printer | IconPrinter | action |
+| tool_search | search | IconSearch | action |
+| user_body | user | IconUser | user |
+| user_logout | logout | IconLogout | action |
